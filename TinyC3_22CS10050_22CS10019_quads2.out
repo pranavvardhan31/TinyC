@@ -1,0 +1,263 @@
+---------------------------------------------------------------------------------------------
+Symbol Table : global						Parent: NULL
+---------------------------------------------------------------------------------------------
+Name			Type		Initial Value	Size	Offset		Nested Table
+max				function		-	4	0	max
+average				function		-	8	4	average
+diff				function		-	4	12	diff
+randm_func				function		-	4	16	randm_func
+min				function		-	4	20	min
+randm_nested				function		-	4	24	randm_nested
+demonstrateFunctions				function		-	0	28	demonstrateFunctions
+main				function		-	4	28	main
+---------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------
+Symbol Table : max						Parent: global
+---------------------------------------------------------------------------------------------
+Name			Type		Initial Value	Size	Offset		Nested Table
+x				int		-	4	0	NULL
+y				int		-	4	4	NULL
+return				function		-	4	8	NULL
+t0				int		-	4	12	NULL
+---------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------
+Symbol Table : average						Parent: global
+---------------------------------------------------------------------------------------------
+Name			Type		Initial Value	Size	Offset		Nested Table
+x				int		-	4	0	NULL
+y				int		-	4	4	NULL
+return				function		-	8	8	NULL
+t0				int		-	4	16	NULL
+t1				float		2.0	8	20	NULL
+t2				int		-	4	28	NULL
+t3				int		-	4	32	NULL
+---------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------
+Symbol Table : diff						Parent: global
+---------------------------------------------------------------------------------------------
+Name			Type		Initial Value	Size	Offset		Nested Table
+x				int		-	4	0	NULL
+y				int		-	4	4	NULL
+return				function		-	4	8	NULL
+t0				int		-	4	12	NULL
+t1				int		-	4	16	NULL
+t2				int		-	4	20	NULL
+---------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------
+Symbol Table : randm_func						Parent: global
+---------------------------------------------------------------------------------------------
+Name			Type		Initial Value	Size	Offset		Nested Table
+x				int		-	4	0	NULL
+y				int		-	4	4	NULL
+d				int		-	4	8	NULL
+return				function		-	4	12	NULL
+ans				int		-	4	16	NULL
+---------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------
+Symbol Table : min						Parent: global
+---------------------------------------------------------------------------------------------
+Name			Type		Initial Value	Size	Offset		Nested Table
+x				int		-	4	0	NULL
+y				int		-	4	4	NULL
+return				function		-	4	8	NULL
+t0				int		-	4	12	NULL
+---------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------
+Symbol Table : randm_nested						Parent: global
+---------------------------------------------------------------------------------------------
+Name			Type		Initial Value	Size	Offset		Nested Table
+x				int		-	4	0	NULL
+y				int		-	4	4	NULL
+return				function		-	4	8	NULL
+ans				int		1	4	12	NULL
+t0				int		1	4	16	NULL
+t1				int		3	4	20	NULL
+---------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------
+Symbol Table : demonstrateFunctions						Parent: global
+---------------------------------------------------------------------------------------------
+Name			Type		Initial Value	Size	Offset		Nested Table
+x				int		-	4	0	NULL
+y				int		-	4	4	NULL
+maxResult				ptr(int)		-	4	8	NULL
+avgResult				ptr(float)		-	4	12	NULL
+diffResult				ptr(int)		-	4	16	NULL
+fibResult				ptr(int)		-	4	20	NULL
+t0				int		-	4	24	NULL
+max				int		-	4	28	NULL
+t1				int		-	4	32	NULL
+t2				float		-	8	36	NULL
+average				int		-	4	44	NULL
+t3				int		-	4	48	NULL
+t4				float		-	8	52	NULL
+t5				int		-	4	60	NULL
+diff				int		-	4	64	NULL
+t6				int		-	4	68	NULL
+t7				int		-	4	72	NULL
+fibonacci				int		-	4	76	NULL
+t8				int		-	4	80	NULL
+---------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------
+Symbol Table : main						Parent: global
+---------------------------------------------------------------------------------------------
+Name			Type		Initial Value	Size	Offset		Nested Table
+return				function		-	4	0	NULL
+diff_result				int		-	4	4	NULL
+x				int		-	4	8	NULL
+y				int		-	4	12	NULL
+b				int		5	4	16	NULL
+t0				int		5	4	20	NULL
+max_result				int		-	4	24	NULL
+fib_result				int		-	4	28	NULL
+avg_result				float		-	8	32	NULL
+randm_nested				int		-	4	40	NULL
+t1				int		10	4	44	NULL
+t2				int		-	4	48	NULL
+t3				int		2	4	52	NULL
+t4				int		3	4	56	NULL
+randm_func				int		-	4	60	NULL
+min				int		-	4	64	NULL
+t5				int		3	4	68	NULL
+t6				int		-	4	72	NULL
+t7				int		5	4	76	NULL
+t8				int		-	4	80	NULL
+t9				int		2	4	84	NULL
+t10				int		-	4	88	NULL
+demonstrateFunctions				int		-	4	92	NULL
+t11				ptr(int)		-	4	96	NULL
+t12				ptr(float)		-	4	100	NULL
+t13				ptr(int)		-	4	104	NULL
+t14				ptr(int)		-	4	108	NULL
+t15				int		-	4	112	NULL
+t16				int		0	4	116	NULL
+---------------------------------------------------------------------------------------------
+
+Three Address Codes:
+1: max:
+2: if x > y goto 5
+3: goto 6
+4: goto 10
+5: goto 8
+6: t0 = y
+7: goto 10
+8: t0 = x
+9: goto 10
+10: return t0
+11: average:
+12: t0 = x + y
+13: t1 = 2.0
+14: t2 = float2int(t1)
+15: t3 = t0 / t2
+16: return t3
+17: diff:
+18: if x > y goto 21
+19: goto 23
+20: goto 28
+21: t0 = x - y
+22: goto 26
+23: t1 = y - x
+24: t2 = t1
+25: goto 28
+26: t2 = t0
+27: goto 28
+28: return t2
+29: randm_func:
+30: ans = d
+31: if x > y goto 33
+32: goto 35
+33: ans = x
+34: goto 36
+35: ans = y
+36: return ans
+37: min:
+38: if x < y goto 41
+39: goto 42
+40: goto 46
+41: goto 44
+42: t0 = y
+43: goto 46
+44: t0 = x
+45: goto 46
+46: return t0
+47: randm_nested:
+48: t0 = 1
+49: ans = t0
+50: t1 = 3
+51: if x < t1 goto 53
+52: goto 60
+53: param x
+54: param y
+55: t0 = 5
+56: param t0
+57: t1 = call randm_func, 3
+58: ans = t1
+59: goto 60
+60: return ans
+61: demonstrateFunctions:
+62: t0 = *maxResult
+63: param x
+64: param y
+65: t1 = call max, 2
+66: *t0 = t1
+67: t2 = *avgResult
+68: param x
+69: param y
+70: t3 = call average, 2
+71: t4 = int2float(t3)
+72: *t2 = t4
+73: t5 = *diffResult
+74: param x
+75: param y
+76: t6 = call diff, 2
+77: *t5 = t6
+78: t7 = *fibResult
+79: param x
+80: t8 = call fibonacci, 1
+81: *t7 = t8
+82: main:
+83: t0 = 5
+84: b = t0
+85: t1 = 10
+86: param t1
+87: param b
+88: t2 = call randm_nested, 2
+89: diff_result = t2
+90: t3 = 2
+91: x = t3
+92: t4 = 3
+93: y = t4
+94: param x
+95: t5 = 3
+96: param t5
+97: t6 = call min, 2
+98: param t6
+99: t7 = 5
+100: param t7
+101: param y
+102: t8 = call min, 2
+103: param t8
+104: t9 = 2
+105: param t9
+106: t10 = call randm_func, 3
+107: b = t10
+108: param x
+109: param y
+110: t11 = &max_result
+111: param t11
+112: t12 = &avg_result
+113: param t12
+114: t13 = &diff_result
+115: param t13
+116: t14 = &fib_result
+117: param t14
+118: t15 = call demonstrateFunctions, 6
+119: t16 = 0
+120: return t16
